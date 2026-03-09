@@ -1,0 +1,5 @@
+crow_all.h
+astro_api
+*.o
+*.out
+.DS_Store
